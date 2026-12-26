@@ -121,3 +121,7 @@ Measures drawing time in five views. `--scene pose`, `people`, `guns` and `fx` r
 | `src/game.*`, `src/ai.cpp` | Player, weapons, enemies, doors, lift, checkpoints |
 | `src/view.cpp`, `src/hud.cpp`, `src/main.cpp` | Scene drawing, HUD and map, menus and main loop |
 | `src/bot.*` | The scripted test player |
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The photo-scanned surfaces in `textures/` come from Poly Haven and are [CC0](textures/SOURCES.md).
