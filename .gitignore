@@ -1,0 +1,8 @@
+# build output, with the baked light and the drawn signs next to the program
+build*/
+*.cache
+
+# full-size pictures; the README uses the small ones in docs/
+/*.png
+
+.DS_Store
